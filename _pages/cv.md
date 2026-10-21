@@ -41,4 +41,4 @@ Work experience
 Academic Service
 ======
 * Conference Program Committee/Reviewer: ICML (2018-present), NeurIPS (2017-present), ICLR (2022-present), AAAI (2021), ACL (2025-present)
-* Area Chair: ICLR (2026)
+* Area Chair: ICLR (2026), ICML (2027)
