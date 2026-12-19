@@ -97,6 +97,8 @@
   github: https://github.com/ZhijianZhou/HL-guass-ppo
 2027-duet:
   paper: https://openreview.net/forum?id=FbFb9YppY2
+2027-raem:
+  paper: https://arxiv.org/abs/2612.12668
 2027-augustus:
   paper: https://openreview.net/forum?id=R0M1g1bwwZ
 2027-spotter:
